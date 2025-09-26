@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloomies Co</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title-container">
+        <br>
+        <span class="n1" id="home"> Bloomies</span> <br> <span class="n2"><i>Flower Shop</i></span>
+        <br> <br>
+        <span class="n3">“Love blooms here every day.”</span>
+        <br><br>
+        <span class="address">Located at</span>
+    </div>
+
+    <br><br><br>
+
+    <div class="nav-bar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contacts">For Buying</a>
+    </div>
+
+    <div class="about-container">
+        <h2 id="about">About Us</h2>
+        <p>Welcome to Bloomies Co, your premier destination for exquisite floral arrangements and gifts. 
+            At Bloomies Co, we believe that flowers have the power to brighten any day and convey heartfelt emotions. 
+            Our mission is to provide our customers with the freshest blooms and the most beautiful designs, 
+            crafted with care and creativity.</p>
+
+            <br><br>
+
+        <p>Founded in 2025, Bloomies Co has quickly become a beloved flower shop in the community, known for our exceptional customer service and attention to detail. 
+            Whether you're celebrating a special occasion or simply want to bring a touch of nature into your home, 
+            we have the perfect arrangement for you.</p>
+
+            <br><br>
+
+        <p>Our team of skilled florists is passionate about their craft and dedicated to creating stunning bouquets that reflect your unique style and preferences. 
+            We source our flowers from local growers and sustainable farms to ensure that every bloom is fresh and vibrant.</p>
+            <br><br>
+        <p>Thank you for choosing Bloomies Co. We look forward to helping you celebrate life's beautiful moments with our exceptional floral creations.</p>
+    </div>
+
+    <br><br>
+
+    <div class="products-container" id="products">
+        <br><br>
+        <h2>Flower's Pricelists</h2>
+
+        <div class="flower-items" id="item1">
+            <br> <br>   
+            <h3 style="font-size: 2rem;">Classic Bouquet</h3>
+            <img src="img/flower1.jpg" alt="Classic Bouquet">
+            <br><br>
+            <p>A classic bouquet of blue flowers, and mixture of lavenders and leaves.</p>
+            <br><br>
+            <p style="font-size: 2rem;">Price: &#8369;200 </p>
+            <br><br>
+            <input value="0" type="number" id="item1Qnty" class="itemQnty" min="1" max="10">
+            <button id="item1Add" class="itemAdd" type="button">Add to Cart</button>
+        </div>
+    </div>
+
+    <br><br>
+
+    <div class="contact-container" id="contacts">
+        <h2>For Buying</h2>
+        <p>If you would like to place an order or have any questions, please contact us.</p>
+        <br>
+        <a href="https://www.facebook.com/joyceann.pascua.90" class="inf"> For Purchase please contact me!</a>
+    </div>
+
+    <br><br>
+
+    <div id="receiptBox">
+        <span class="recHead">Here is your receipt!</span>
+        <div id="cart1" class="cartCon">
+            <span id="cartName1" class="cartName">Classic Bouquet</span>
+            <span id="cartQuantity1" class="cartQuantity">0</span>            
+            <br>
+            <span id="cartCost1"><span class="ccValue" id="cc1Value">0</span> Each</span>
+        </div>
+
+        <br><br><br>
+
+        <div id="totalCCon">
+            Total Payout: <span id="tccValue">0</span>
+            <br><br>
+            <button type="button" id="copy-text" class="itemAdd">Copy Receipt!</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
